@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161529">
+  <title>LED Mansion | Exclusive & Limited Edition LED Wall Art Print</title>
+  <meta name="description" content="Exclusive & Limited Edition LED Wall Art. Handmade illuminated artworks from Italian-based LED Mansion art studio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/base.css">
+  <style>
+    :root {
+      --color-accent: #7F00FF;
+      --color-header-background: #161529;
+      --color-base-background: #f8f8f8;
+      --font-heading: 'Poppins', sans-serif;
+      --font-body: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="template-index">
+
+  <!-- Skip to content -->
+  <a class="visually-hidden" href="#MainContent">Skip to content</a>
+
+  <!-- Mobile overlay -->
+  <div id="mobile-overlay" class="mobile-overlay"></div>
+
+  <!-- Mobile menu -->
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu__header">
+      <a href="/" class="header__logo">
+        <span style="font-size:18px;font-weight:700;letter-spacing:0.05em;color:white;">
+          led<span style="color:#7F00FF;">m</span>ansion<sup style="font-size:9px;">&reg;</sup>
+        </span>
+      </a>
+      <button class="mobile-menu__close" aria-label="Close menu">&#x2715;</button>
+    </div>
+    <div class="mobile-menu__nav">
+      <a href="/" class="mobile-menu__link">HOME</a>
+      <a href="#" class="mobile-menu__link">SHOP ART</a>
+      <a href="#" class="mobile-menu__link">CUSTOM PROJECT</a>
+      <a href="#" class="mobile-menu__link">REVIEWS</a>
+      <a href="#" class="mobile-menu__link">FAQ'S</a>
+      <a href="#" class="mobile-menu__link">ABOUT US</a>
+      <a href="#" class="mobile-menu__link">CONTACT</a>
+      <a href="#" class="mobile-menu__link">VIP CLUB</a>
+      <a href="#" class="mobile-menu__link">ART BLOG</a>
+    </div>
+  </nav>
+
+  <!-- Cart drawer overlay -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay"></div>
+
+  <!-- Cart drawer -->
+  <div id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="cart-drawer__header">
+      <span class="cart-drawer__title">Your Cart</span>
+      <button class="cart-drawer__close" aria-label="Close cart">&#x2715;</button>
+    </div>
+    <div class="cart-drawer__body">
+      <div class="cart-drawer__empty">Your cart is empty</div>
+    </div>
+    <div class="cart-drawer__footer">
+      <div class="cart-drawer__subtotal">
+        <span>Subtotal</span>
+        <span>$0.00</span>
+      </div>
+      <p style="font-size:11px;color:#888;margin-bottom:12px;text-align:center;">Shipping and taxes calculated at checkout</p>
+      <a href="#" class="btn btn--atc">Checkout</a>
+      <a href="#" style="display:block;text-align:center;font-size:12px;color:#666;margin-top:10px;text-decoration:underline;">View full cart</a>
+    </div>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" style="background:#161529;color:#ffffff;">
+    <div class="container">
+      FREE SHIPPING ON ORDERS OVER $200 | LIMITED EDITION LED ART
+    </div>
+  </div>
+
+  <!-- Header -->
+  <div class="header-wrapper">
+    <header class="header">
+      <a href="/" class="header__logo" aria-label="LED Mansion">
+        <span style="font-size:18px;font-weight:700;letter-spacing:0.05em;color:white;">
+          led<span style="color:#7F00FF;">m</span>ansion<sup style="font-size:9px;">&reg;</sup>
+        </span>
+      </a>
+      <nav class="header__nav" aria-label="Main navigation">
+        <div class="header__nav-item"><a href="/" class="header__nav-link">HOME</a></div>
+        <div class="header__nav-item">
+          <a href="#" class="header__nav-link">SHOP ART <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          <div class="header__dropdown">
+            <a href="#" class="header__dropdown-link">ALL LED ARTWORKS</a>
+            <a href="#" class="header__dropdown-link">BEST SELLERS</a>
+            <a href="#" class="header__dropdown-link">NEW RELEASES</a>
+            <a href="#" class="header__dropdown-link">LEDMANSION ORIGINALS</a>
+          </div>
+        </div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">CUSTOM PROJECT</a></div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">REVIEWS</a></div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">FAQ'S</a></div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">ABOUT US</a></div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">CONTACT</a></div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">VIP CLUB</a></div>
+        <div class="header__nav-item"><a href="#" class="header__nav-link">ART BLOG</a></div>
+      </nav>
+      <div class="header__icons">
+        <button class="header__lang-btn" aria-label="Select language">
+          ENGLISH
+          <svg width="8" height="5" viewBox="0 0 8 5" fill="none"><path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <a href="#" class="header__icon-btn" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        </a>
+        <a href="#" class="header__icon-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        </a>
+        <button class="header__icon-btn" data-open-cart aria-label="Open cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><line x1="16" y1="10" x2="16" y2="18"/><line x1="8" y1="10" x2="8" y2="18"/></svg>
+          <span class="header__cart-count" style="display:none;">0</span>
+        </button>
+        <button class="header__hamburger" aria-label="Open menu">
+          <svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="1" y1="2" x2="21" y2="2"/><line x1="1" y1="8" x2="21" y2="8"/><line x1="1" y1="14" x2="21" y2="14"/></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Main content -->
+  <main id="MainContent" tabindex="-1">
+
+    <!-- ===== SLIDESHOW ===== -->
+    <div class="hero-slideshow" id="slideshow-main">
+      <div class="hero-slideshow__track">
+        <div class="hero-slideshow__slide">
+          <div class="hero-slideshow__media" style="background:linear-gradient(135deg,#161529 0%,#2a1a4e 50%,#4a1a6e 100%);"></div>
+          <div class="hero-slideshow__overlay"></div>
+          <div class="hero-slideshow__content">
+            <p class="hero-slideshow__subtitle">LIMITED HANDMADE LIGHTS ARTWORKS</p>
+            <h2 class="hero-slideshow__title">GALLERY LED ART</h2>
+            <a href="#" class="btn btn--ghost">SHOP ART</a>
+          </div>
+        </div>
+        <div class="hero-slideshow__slide">
+          <div class="hero-slideshow__media" style="background:linear-gradient(135deg,#1a0a2e 0%,#2d1b69 50%,#161529 100%);"></div>
+          <div class="hero-slideshow__overlay"></div>
+          <div class="hero-slideshow__content">
+            <p class="hero-slideshow__subtitle">EXCLUSIVE &amp; LIMITED EDITION</p>
+            <h2 class="hero-slideshow__title">LED WALL ART</h2>
+            <a href="#" class="btn btn--ghost">DISCOVER</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slideshow__nav">
+        <button class="hero-slideshow__dot active" aria-label="Slide 1"></button>
+        <button class="hero-slideshow__dot" aria-label="Slide 2"></button>
+      </div>
+    </div>
+
+    <!-- ===== BEST SELLER ===== -->
+    <section class="section" style="background:#f8f8f8;">
+      <div class="container">
+        <h2 class="section__heading" style="color:#161529;">BEST SELLER</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#2a1a4e,#4a2a7e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#9733;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Marilyn Bubble LED</div>
+              <div class="product-card__price">$269.00</div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#1a2a4e,#2a4a7e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#9733;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Audrey Glow LED</div>
+              <div class="product-card__price">$289.00</div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#4a1a3e,#7a2a5e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#9733;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Pop Art Neon LED</div>
+              <div class="product-card__price">$249.00</div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#2a1a2e,#5a2a6e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#9733;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Street Art LED</div>
+              <div class="product-card__price">$299.00</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:40px;">
+          <a href="#" class="btn btn--secondary">VIEW ALL</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEW RELEASE ===== -->
+    <section class="section" style="background:#ffffff;">
+      <div class="container">
+        <h2 class="section__heading" style="color:#161529;">NEW RELEASE</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#3a1a5e,#6a2a8e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#10024;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Urban Graffiti LED</div>
+              <div class="product-card__price">$319.00</div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#1a1a4e,#3a3a7e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#10024;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Abstract Light LED</div>
+              <div class="product-card__price">$279.00</div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#2a0a3e,#5a1a6e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#10024;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Retro Icon LED</div>
+              <div class="product-card__price">$259.00</div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__media" style="background:linear-gradient(135deg,#4a1a2e,#7a2a4e);aspect-ratio:1;display:flex;align-items:center;justify-content:center;">
+              <span style="color:rgba(255,255,255,0.15);font-size:48px;">&#10024;</span>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__title">Cinema Star LED</div>
+              <div class="product-card__price">$339.00</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:40px;">
+          <a href="#" class="btn btn--secondary">VIEW ALL</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== IMAGE WITH TEXT (About) ===== -->
+    <section class="section" style="background:#f8f8f8;">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+          <div>
+            <p style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#7F00FF;margin-bottom:8px;">ABOUT US</p>
+            <h2 style="font-size:28px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:16px;color:#161529;">LEDMANSION&reg; IS AN ITALIAN-BASED ART STUDIO WHERE LIGHT MEETS EMOTION.</h2>
+            <div style="font-size:14px;color:#444444;line-height:1.8;margin-bottom:24px;">
+              <p>Every piece in our LEDMansion Originals collection is fully handcrafted by us, blending artistic vision with illuminated design. For all other collections, we carefully curate unique artworks that align with our style &mdash; bold, powerful, and illuminated.</p>
+            </div>
+            <a href="#" class="btn btn--primary">DISCOVER MORE</a>
+          </div>
+          <div>
+            <div style="background:linear-gradient(135deg,#2a1a4e,#161529);aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:4px;">
+              <span style="color:rgba(127,0,255,0.3);font-size:64px;">&#9733;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LOGO LIST (B2B) ===== -->
+    <section class="section--sm" style="background:#ffffff;">
+      <div class="container">
+        <h2 style="text-align:center;font-size:12px;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:4px;color:#666;">HOTELS, RESTAURANTS AND MORE</h2>
+        <p style="text-align:center;font-size:11px;color:#888;margin-bottom:24px;letter-spacing:0.15em;text-transform:uppercase;">BUSINESS CUSTOMERS</p>
+        <div class="logo-list">
+          <span style="font-size:14px;font-weight:700;color:#999;">Hotel Partner</span>
+          <span style="font-size:14px;font-weight:700;color:#999;">Restaurant</span>
+          <span style="font-size:14px;font-weight:700;color:#999;">Gallery</span>
+          <span style="font-size:14px;font-weight:700;color:#999;">Business</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RICH TEXT (B2B CTA) ===== -->
+    <section class="section" style="background:#f8f8f8;">
+      <div class="container">
+        <div class="rich-text" style="color:#444444;">
+          <h2 class="rich-text__heading" style="color:#161529;">BECOME A BUSINESS PARTNER</h2>
+          <div class="rich-text__body"><p>Join as a reseller or collaborate on unique initiatives for your events.</p></div>
+          <a href="#" class="btn btn--primary">MORE INFORMATION</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS CAROUSEL ===== -->
+    <section class="section reviews-section" style="background:#f8f8f8;">
+      <div class="container">
+        <p class="reviews-section__heading">Let customers speak for us</p>
+        <p class="reviews-section__count">from 104 reviews</p>
+        <div class="reviews-carousel">
+          <div class="review-card">
+            <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="review-card__author">Serena M.</div>
+            <div class="review-card__verified">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="6" fill="#27ae60"/><path d="M3 6l2 2 4-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Verified
+            </div>
+            <div class="review-card__title">REGALO RIUSCITO ALLA GRANDE</div>
+            <div class="review-card__text">Ho comprato il quadro come regalo e ha fatto un figurone. I led valorizzano tantissimo il dipinto.</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="review-card__author">Michele V.</div>
+            <div class="review-card__verified">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="6" fill="#27ae60"/><path d="M3 6l2 2 4-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Verified
+            </div>
+            <div class="review-card__title">Quando l'arte ti colpisce!</div>
+            <div class="review-card__text">Colpito da tanta particolarit&agrave;, decido subito di acquistarlo. Prodotto di altissima qualit&agrave;.</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="review-card__author">John D.</div>
+            <div class="review-card__verified">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="6" fill="#27ae60"/><path d="M3 6l2 2 4-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Verified
+            </div>
+            <div class="review-card__title">Absolutely stunning</div>
+            <div class="review-card__text">The LED wall art is absolutely stunning. Quality is top notch and it arrived beautifully packaged.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INSTAGRAM FEED ===== -->
+    <section class="instagram-section" style="background:#f8f8f8;">
+      <div class="container">
+        <p class="instagram-section__heading">Instagram @led.mansion</p>
+        <div class="instagram-grid">
+          <div class="instagram-item">
+            <div style="background:#161529;width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,0.3)" stroke="none"/></svg>
+            </div>
+          </div>
+          <div class="instagram-item">
+            <div style="background:#1a0a2e;width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,0.3)" stroke="none"/></svg>
+            </div>
+          </div>
+          <div class="instagram-item">
+            <div style="background:#2a1a4e;width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,0.3)" stroke="none"/></svg>
+            </div>
+          </div>
+          <div class="instagram-item">
+            <div style="background:#3a1a5e;width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,0.3)" stroke="none"/></svg>
+            </div>
+          </div>
+          <div class="instagram-item">
+            <div style="background:#4a1a6e;width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,0.3)" stroke="none"/></svg>
+            </div>
+          </div>
+          <div class="instagram-item">
+            <div style="background:#2d1b69;width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,0.3)" stroke="none"/></svg>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:24px;">
+          <a href="https://instagram.com/led.mansion" target="_blank" rel="noopener" class="btn btn--secondary">FOLLOW @LED.MANSION</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <section class="contact-section" style="background:#f8f8f8;">
+      <div class="container">
+        <h2 class="contact-section__heading">CONTACT US</h2>
+        <form id="ContactForm">
+          <div class="contact-form">
+            <div>
+              <input type="text" placeholder="Name" autocomplete="name" required>
+            </div>
+            <div>
+              <input type="email" placeholder="E-mail" autocomplete="email" required>
+            </div>
+            <div>
+              <textarea placeholder="Message" required></textarea>
+            </div>
+            <div class="contact-form__checkbox">
+              <input type="checkbox" id="ContactForm-terms" required>
+              <label for="ContactForm-terms">Accept the Terms of Use *</label>
+            </div>
+            <button type="submit" class="btn btn--primary">SEND MESSAGE</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__col-title">SHOP</h3>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">All LED Artworks</a></li>
+            <li><a href="#" class="footer__link">Best Sellers</a></li>
+            <li><a href="#" class="footer__link">New Releases</a></li>
+            <li><a href="#" class="footer__link">LEDMansion Originals</a></li>
+            <li><a href="#" class="footer__link">Custom Project</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__col-title">CUSTOMER SERVICE</h3>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Contact Us</a></li>
+            <li><a href="#" class="footer__link">Shipping Policy</a></li>
+            <li><a href="#" class="footer__link">Return Policy</a></li>
+            <li><a href="#" class="footer__link">Privacy Policy</a></li>
+            <li><a href="#" class="footer__link">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__col-title">#LEDMANSION</h3>
+          <p class="footer__link" style="margin-bottom:12px;font-size:12px;color:rgba(255,255,255,0.6);">
+            Italian-based LED Art Studio. Every piece is handcrafted, illuminated, and limited.
+          </p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/led.mansion" class="footer__social-icon" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 LED Mansion. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" aria-label="Back to top" style="display:none;position:fixed;bottom:24px;right:24px;width:44px;height:44px;background:var(--color-accent);color:white;border:none;cursor:pointer;z-index:500;align-items:center;justify-content:center;font-size:20px;">&#8593;</button>
+
+  <!-- Theme JS -->
+  <script src="assets/theme.js" defer></script>
+
+</body>
+</html>
